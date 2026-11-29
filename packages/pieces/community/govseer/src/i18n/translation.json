@@ -36,7 +36,7 @@
   "Quebec French labels": "Quebec French labels",
   "Language": "Language",
   "Safety Data Sheet": "Safety Data Sheet",
-  "The safety data sheet as a PDF, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.": "The safety data sheet as a PDF, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.",
+  "The safety data sheet as a PDF, a Word (.docx) file or a photo of a page, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.": "The safety data sheet as a PDF, a Word (.docx) file or a photo of a page, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.",
   "Bulgarian": "Bulgarian",
   "Croatian": "Croatian",
   "Czech": "Czech",

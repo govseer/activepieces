@@ -12,7 +12,7 @@ export const getShippingFields = createAction({
   audience: 'both',
   aiMetadata: {
     description:
-      'Read section 14 of a safety data sheet (PDF) and return the transport fields: UN number, proper shipping name, hazard class and packing group, checked against sections 2 and 3, with the US ground limited quantity rule for that class and packing group. Use for shipping and carrier forms; a product not regulated for transport returns empty fields. Each call counts one sheet against the plan; safe to retry.',
+      'Read section 14 of a safety data sheet (PDF, Word file or page photo) and return the transport fields: UN number, proper shipping name, hazard class and packing group, checked against sections 2 and 3, with the US ground limited quantity rule for that class and packing group. Use for shipping and carrier forms; a product not regulated for transport returns empty fields. Each call counts one sheet against the plan; safe to retry.',
     idempotent: true,
   },
   props: {
