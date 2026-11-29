@@ -25,7 +25,7 @@ async function readSheet({
     method: HttpMethod.POST,
     url: `${BASE_URL}${path}`,
     authentication: { type: AuthenticationType.BEARER_TOKEN, token: apiKey },
-    headers: { 'Content-Type': 'application/pdf' },
+    headers: { 'Content-Type': contentTypeOf({ sheet }) },
     queryParams,
     body: sheet.data,
     timeout: 280000,
@@ -55,14 +55,29 @@ function sheetProperty() {
   return Property.File({
     displayName: 'Safety Data Sheet',
     description:
-      'The safety data sheet as a PDF, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.',
+      'The safety data sheet as a PDF, a Word (.docx) file or a photo of a page, for example from a trigger, a Google Drive or email step, or an HTTP request. It may be in any EU language.',
     required: true,
   });
+}
+
+function contentTypeOf({ sheet }: { sheet: ApFile }): string {
+  return CONTENT_TYPES[(sheet.extension ?? '').toLowerCase()] ?? 'application/octet-stream';
 }
 
 function languageOptions({ languages }: { languages: string[][] }) {
   return languages.map(([label, value]) => ({ label, value }));
 }
+
+const CONTENT_TYPES: Record<string, string> = {
+  pdf: 'application/pdf',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  png: 'image/png',
+  jpg: 'image/jpeg',
+  jpeg: 'image/jpeg',
+  webp: 'image/webp',
+  heic: 'image/heic',
+  heif: 'image/heif',
+};
 
 const BASE_URL = 'https://govseer-api-823928849037.europe-west1.run.app';
 

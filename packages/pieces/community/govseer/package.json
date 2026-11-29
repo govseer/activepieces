@@ -1,6 +1,6 @@
 {
   "name": "@govseer/piece-govseer",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Govseer for Activepieces: EU CLP labels, marketplace and shipping fields, and OSHA HCS and WHMIS checks from safety data sheets.",
   "license": "MIT",
   "homepage": "https://govseer.com/docs/api",

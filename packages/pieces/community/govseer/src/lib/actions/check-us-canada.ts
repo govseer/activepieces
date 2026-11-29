@@ -11,7 +11,7 @@ export const checkUsCanada = createAction({
   audience: 'both',
   aiMetadata: {
     description:
-      'Check a safety data sheet (PDF) against the US OSHA Hazard Communication Standard 2024 and Canada\'s WHMIS and return each gap with the rule it comes from. Use for US and Canadian sheets; for EU labels use Get EU CLP Label. Each call counts one sheet against the plan; safe to retry.',
+      'Check a safety data sheet (PDF, Word file or page photo) against the US OSHA Hazard Communication Standard 2024 and Canada\'s WHMIS and return each gap with the rule it comes from. Use for US and Canadian sheets; for EU labels use Get EU CLP Label. Each call counts one sheet against the plan; safe to retry.',
     idempotent: true,
   },
   props: {

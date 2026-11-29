@@ -11,7 +11,7 @@ export const getMarketplaceFields = createAction({
   audience: 'both',
   aiMetadata: {
     description:
-      'Read a chemical product\'s safety data sheet (PDF) and return the hazard fields that bol.com, eBay and Amazon EU listing forms ask for, in the languages the seller sells in. Use when filling marketplace listings; for the full EU label text use Get EU CLP Label. Each call counts one sheet against the plan; safe to retry.',
+      'Read a chemical product\'s safety data sheet (PDF, Word file or page photo) and return the hazard fields that bol.com, eBay and Amazon EU listing forms ask for, in the languages the seller sells in. Use when filling marketplace listings; for the full EU label text use Get EU CLP Label. Each call counts one sheet against the plan; safe to retry.',
     idempotent: true,
   },
   props: {

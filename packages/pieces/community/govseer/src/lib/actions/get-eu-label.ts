@@ -12,7 +12,7 @@ export const getEuLabel = createAction({
   audience: 'both',
   aiMetadata: {
     description:
-      'Read a chemical product\'s safety data sheet (PDF) and return its EU CLP label elements: pictograms, signal word, hazard and precautionary statements in their official wording, and the "Contains" line, in the chosen EU languages, with what the sheet leaves open. Use for EU product pages and labels; for marketplace forms use Get Marketplace Hazard Fields, for transport data use Get Shipping Fields. Each call counts one sheet against the plan; safe to retry.',
+      'Read a chemical product\'s safety data sheet (PDF, Word file or page photo) and return its EU CLP label elements: pictograms, signal word, hazard and precautionary statements in their official wording, and the "Contains" line, in the chosen EU languages, with what the sheet leaves open. Use for EU product pages and labels; for marketplace forms use Get Marketplace Hazard Fields, for transport data use Get Shipping Fields. Each call counts one sheet against the plan; safe to retry.',
     idempotent: true,
   },
   props: {
