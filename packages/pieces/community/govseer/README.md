@@ -1,6 +1,6 @@
 # Govseer piece for Activepieces
 
-The [Govseer](https://govseer.com) piece for [Activepieces](https://www.activepieces.com). Send a safety data sheet (PDF) and get back what a seller needs from it, each answer citing the rule it comes from.
+The [Govseer](https://govseer.com) piece for [Activepieces](https://www.activepieces.com). Send a safety data sheet (a PDF, a Word file or a photo of a page) and get back what a seller needs from it, each answer citing the rule it comes from.
 
 ## Install
 
@@ -29,4 +29,5 @@ The results are a tool, not legal advice. Support: [govseer.com/support](https:/
 
 ## Version history
 
+- 0.0.2: safety data sheets as Word files or page photos (iPhone HEIC included), as well as PDF.
 - 0.0.1: first release.
